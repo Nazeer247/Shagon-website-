@@ -33,7 +33,7 @@ section{max-width:1160px;margin:auto;padding:clamp(68px,9vw,112px) clamp(20px,5v
 <p class="note">Your order is confirmed only when the restaurant replies. Delivery fee and payment are agreed on WhatsApp.</p>
 </form></div></div><script>
 (()=>{
-const OK=['Breakfast','Soups','Appetizers','Salads','Rice & Noodles','Mains','Sizzling','Premium','Teriyaki & Curry','Sushi (4 pcs)','Dessert','Mocktails','Milkshakes','Juices & Soft Drinks','Hot Drinks'];
+const OK=['Breakfast','Soups','Appetizers','Salads','Rice & Noodles','Mains','Sizzling','Premium','Teriyaki & Curry','Sushi (4 pcs)','Dessert','Mocktails','Cocktails','Milkshakes','Juices & Soft Drinks','Beer','Hot Drinks','Wine · bottle','Spirits · bottle','Shisha'];
 const $=id=>document.getElementById(id), n=v=>'₦'+Math.round(v).toLocaleString('en-NG');
 let cart={};try{cart=JSON.parse(localStorage.getItem('shoganCart'))||{}}catch(e){}
 document.querySelectorAll('.panel').forEach(p=>{const cat=p.getAttribute('aria-label');if(!OK.includes(cat))return;
